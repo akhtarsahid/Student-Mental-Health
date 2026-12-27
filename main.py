@@ -11,7 +11,7 @@ app = FastAPI(title='Student Mental Health API')
 
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=['http://localhost:3000', 'http://localhost:5173', 'http://127.0.0.1:5500'],
+    allow_origins=['http://127.0.0.1:5500', 'https://student-mental-health-6.onrender.com'],
     allow_methods=['GET', 'POST'],
     allow_headers=['*'],
 )
