@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MindTrack | Student Mental Health</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>🧠 MindTrack</h1>
+    <p>Predict your mental health score and track how it changes.</p>
+  </header>
+
+  <main>
+    <form id="predictForm" novalidate>
+        <section class="card">
+          <h2><b>1</b> About you</h2>
+          <div class="slider">
+            <div class="row"><label for="Age">Age</label>
+              <input id="Age" name="Age" type="number" min="10" max="100" step="1" value="21" required></div>
+            <input type="range" min="10" max="100" step="1" value="21" data-sync="Age" aria-label="Age slider">
+            <small class="error" data-for="Age"></small>
+          </div>
+          <fieldset class="group">
+            <legend>Gender</legend>
+            <div class="chips">
+              <label class="chip"><input type="radio" name="Gender" value="Male" required><span>👨 Male</span></label>
+              <label class="chip"><input type="radio" name="Gender" value="Female" required><span>👩 Female</span></label>
+            </div>
+            <small class="error" data-for="Gender"></small>
+          </fieldset>
+          <fieldset class="group">
+            <legend>Academic level</legend>
+            <div class="chips">
+              <label class="chip"><input type="radio" name="Academic_Level" value="High School" required><span>🏫 High School</span></label>
+              <label class="chip"><input type="radio" name="Academic_Level" value="Undergraduate" required><span>🎓 Undergraduate</span></label>
+              <label class="chip"><input type="radio" name="Academic_Level" value="Graduate" required><span>📜 Graduate</span></label>
+            </div>
+            <small class="error" data-for="Academic_Level"></small>
+          </fieldset>
+          <fieldset class="group">
+            <legend>Country</legend>
+            <div class="chips">
+              <label class="chip"><input type="radio" name="grouped_country" value="India" required><span>India</span></label>
+              <label class="chip"><input type="radio" name="grouped_country" value="USA" required><span>USA</span></label>
+              <label class="chip"><input type="radio" name="grouped_country" value="Canada" required><span>Canada</span></label>
+              <label class="chip"><input type="radio" name="grouped_country" value="Australia" required><span>Australia</span></label>
+              <label class="chip"><input type="radio" name="grouped_country" value="UK" required><span>UK</span></label>
+              <label class="chip"><input type="radio" name="grouped_country" value="Germany" required><span>Germany</span></label>
+              <label class="chip"><input type="radio" name="grouped_country" value="Mexico" required><span>Mexico</span></label>
+              <label class="chip"><input type="radio" name="grouped_country" value="Turkey" required><span>Turkey</span></label>
+              <label class="chip"><input type="radio" name="grouped_country" value="France" required><span>France</span></label>
+              <label class="chip"><input type="radio" name="grouped_country" value="Other" required><span>Other</span></label>
+            </div>
+            <small class="error" data-for="grouped_country"></small>
+          </fieldset>
+        </section>
+        <section class="card">
+          <h2><b>2</b> Social media</h2>
+          <fieldset class="group">
+            <legend>Most used platform</legend>
+            <div class="chips">
+              <label class="chip"><input type="radio" name="Most_Used_Platform" value="Instagram" required><span>Instagram</span></label>
+              <label class="chip"><input type="radio" name="Most_Used_Platform" value="TikTok" required><span>TikTok</span></label>
+              <label class="chip"><input type="radio" name="Most_Used_Platform" value="Facebook" required><span>Facebook</span></label>
+              <label class="chip"><input type="radio" name="Most_Used_Platform" value="LinkedIn" required><span>LinkedIn</span></label>
+              <label class="chip"><input type="radio" name="Most_Used_Platform" value="YouTube" required><span>YouTube</span></label>
+              <label class="chip"><input type="radio" name="Most_Used_Platform" value="Twitter" required><span>Twitter</span></label>
+              <label class="chip"><input type="radio" name="Most_Used_Platform" value="Snapchat" required><span>Snapchat</span></label>
+              <label class="chip"><input type="radio" name="Most_Used_Platform" value="WhatsApp" required><span>WhatsApp</span></label>
+              <label class="chip"><input type="radio" name="Most_Used_Platform" value="LINE" required><span>LINE</span></label>
+              <label class="chip"><input type="radio" name="Most_Used_Platform" value="VKontakte" required><span>VKontakte</span></label>
+              <label class="chip"><input type="radio" name="Most_Used_Platform" value="KakaoTalk" required><span>KakaoTalk</span></label>
+              <label class="chip"><input type="radio" name="Most_Used_Platform" value="WeChat" required><span>WeChat</span></label>
+            </div>
+            <small class="error" data-for="Most_Used_Platform"></small>
+          </fieldset>
+          <fieldset class="group">
+            <legend>Purpose of use</legend>
+            <div class="chips">
+              <label class="chip"><input type="radio" name="Purpose_Of_Use" value="Networking" required><span>🤝 Networking</span></label>
+              <label class="chip"><input type="radio" name="Purpose_Of_Use" value="Education" required><span>📚 Education</span></label>
+              <label class="chip"><input type="radio" name="Purpose_Of_Use" value="Entertainment" required><span>🎬 Entertainment</span></label>
+              <label class="chip"><input type="radio" name="Purpose_Of_Use" value="News" required><span>📰 News</span></label>
+            </div>
+            <small class="error" data-for="Purpose_Of_Use"></small>
+          </fieldset>
+          <div class="slider">
+            <div class="row"><label for="Avg_Daily_Usage_Hours">Daily usage (hours)</label>
+              <input id="Avg_Daily_Usage_Hours" name="Avg_Daily_Usage_Hours" type="number" min="0" max="24" step="any" value="4.5" required></div>
+            <input type="range" min="0" max="24" step="0.1" value="4.5" data-sync="Avg_Daily_Usage_Hours" aria-label="Daily usage (hours) slider">
+            <small class="error" data-for="Avg_Daily_Usage_Hours"></small>
+          </div>
+          <div class="slider">
+            <div class="row"><label for="Daily_Unlocks">Phone unlocks per day</label>
+              <input id="Daily_Unlocks" name="Daily_Unlocks" type="number" min="0" step="1" value="150" required></div>
+            <input type="range" min="0" max="500" step="1" value="150" data-sync="Daily_Unlocks" aria-label="Phone unlocks per day slider">
+            <small class="error" data-for="Daily_Unlocks"></small>
+          </div>
+        </section>
+        <section class="card">
+          <h2><b>3</b> Daily routine</h2>
+          <div class="slider">
+            <div class="row"><label for="Study_Hours">Study hours</label>
+              <input id="Study_Hours" name="Study_Hours" type="number" min="0" max="24" step="any" value="3" required></div>
+            <input type="range" min="0" max="24" step="0.1" value="3" data-sync="Study_Hours" aria-label="Study hours slider">
+            <small class="error" data-for="Study_Hours"></small>
+          </div>
+          <div class="slider">
+            <div class="row"><label for="Physical_Activity_Hours">Physical activity (hours)</label>
+              <input id="Physical_Activity_Hours" name="Physical_Activity_Hours" type="number" min="0" max="24" step="any" value="1.5" required></div>
+            <input type="range" min="0" max="24" step="0.1" value="1.5" data-sync="Physical_Activity_Hours" aria-label="Physical activity (hours) slider">
+            <small class="error" data-for="Physical_Activity_Hours"></small>
+          </div>
+          <div class="slider">
+            <div class="row"><label for="Sleep_Hours_Per_Night">Sleep (hours)</label>
+              <input id="Sleep_Hours_Per_Night" name="Sleep_Hours_Per_Night" type="number" min="0" max="24" step="any" value="7" required></div>
+            <input type="range" min="0" max="24" step="0.1" value="7" data-sync="Sleep_Hours_Per_Night" aria-label="Sleep (hours) slider">
+            <small class="error" data-for="Sleep_Hours_Per_Night"></small>
+          </div>
+          <fieldset class="group">
+            <legend>Stress level</legend>
+            <div class="chips">
+              <label class="chip"><input type="radio" name="Stress_Level" value="Low" required><span>😌 Low</span></label>
+              <label class="chip"><input type="radio" name="Stress_Level" value="Medium" required><span>🙂 Medium</span></label>
+              <label class="chip"><input type="radio" name="Stress_Level" value="High" required><span>😟 High</span></label>
+              <label class="chip"><input type="radio" name="Stress_Level" value="Very High" required><span>😣 Very High</span></label>
+            </div>
+            <small class="error" data-for="Stress_Level"></small>
+          </fieldset>
+        </section>
+
+      <div class="actions">
+        <button type="submit" id="submitBtn">✨ Predict score</button>
+        <button type="reset" class="ghost">Reset</button>
+      </div>
+    </form>
+
+    <aside>
+      <section class="card result" aria-live="polite">
+        <div id="idle">
+          <div class="big-icon">📊</div>
+          <p>Fill the form and press <strong>Predict score</strong>.</p>
+        </div>
+        <div id="loading" hidden>
+          <div class="loader"><i></i><i></i><i></i><span>🧠</span></div>
+          <p id="loadingText">Analysing your habits</p>
+          <div class="progress"><div></div></div>
+        </div>
+        <div id="success" hidden>
+          <div class="gauge" id="gauge"><div><span id="score">0.00</span><small>out of 10</small></div></div>
+          <p id="change"></p>
+        </div>
+        <div id="failure" hidden>
+          <div class="big-icon">⚠️</div>
+          <p id="errorMessage"></p>
+        </div>
+        <p class="note">A model estimate, not a medical diagnosis.</p>
+      </section>
+
+      <section class="card">
+        <div class="row">
+          <h2>📈 Your progress</h2>
+          <button type="button" id="clearBtn" class="ghost small">Clear</button>
+        </div>
+        <div class="stats">
+          <div><b id="statCount">0</b><small>Checks</small></div>
+          <div><b id="statAvg">-</b><small>Average</small></div>
+          <div><b id="statBest">-</b><small>Highest</small></div>
+        </div>
+        <svg id="chart" viewBox="0 0 320 180" role="img" aria-label="History of predicted scores"></svg>
+        <p class="note">Last 10 results, saved only in this browser.</p>
+      </section>
+    </aside>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
